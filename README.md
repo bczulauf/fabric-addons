@@ -47,7 +47,7 @@ Catalog fields:
 | `files` | yes | `{ path, description? }`, `path` relative to `files/` |
 | `promptNotes` | no | Extra instructions appended to the generated prompt |
 
-Nothing is generated or built — the web app reads `catalog.json` straight off the default branch, so a merged change is live immediately.
+Nothing is generated or built — the web app reads `catalog.json` straight off the default branch. Allow up to about five minutes for a merge to show up: `raw.githubusercontent.com` serves with `max-age=300` and lags the push. Adding a query string does not bust it.
 
 ## Why files, not a package
 
