@@ -1,5 +1,5 @@
 /**
- * The Rayfin Way — layout primitives for a scroll-as-deck site.
+ * Warm Brutalist Deck — layout primitives for a scroll-as-deck site.
  *
  * A "deck" site is a single scrolling page split into full-bleed sections,
  * each with one idea and one heading. These are the pieces every section uses.

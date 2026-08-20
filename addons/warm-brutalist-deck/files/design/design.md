@@ -1,4 +1,4 @@
-# The Rayfin Way — design language
+# Warm Brutalist Deck — design language
 
 Read this before building any UI in this app. It describes a specific look, not
 a general-purpose design system. If a request conflicts with something here,
@@ -10,8 +10,12 @@ Scroll-as-deck sites: a single page split into full-bleed sections, one idea per
 section, meant to be read on a laptop and projected in a room. Think a
 hand-made conference talk rather than a dashboard.
 
-It is deliberately **not** a product UI. It is warm, rounded, and slightly
-playful, so it reads as a point of view rather than as software.
+Two things define it. The palette is **warm**: kraft paper and cream, never
+white and never cool grey. The surfaces are **brutalist**: heavy ink borders and
+hard offset shadows with zero blur, never soft elevation.
+
+It is deliberately not a product UI. It is warm, rounded, and slightly playful,
+so it reads as a point of view rather than as software.
 
 ## Foundations
 
@@ -129,11 +133,11 @@ Use it for product mocks only. It is not a dark mode and not a density toggle.
 1. Import the stylesheet once from your app entry, after any Tailwind import
    it replaces:
    ```ts
-   import './styles/rayfin-way.css';
+   import './styles/warm-brutalist.css';
    ```
    The file starts with `@import 'tailwindcss'`, so it can be the only global
    stylesheet. Requires Tailwind v4.
 2. Add the font links to `index.html` `<head>` (the exact tags are in a comment
-   at the top of `rayfin-way.css`). Without them the whole look collapses to a
-   generic sans.
+   at the top of `warm-brutalist.css`). Without them the whole look collapses to
+   a generic sans.
 3. Build pages out of `Section` + `SectionHeader` + `Panel`.

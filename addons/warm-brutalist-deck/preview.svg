@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="The Rayfin Way: kraft canvas with cream panels and hard offset shadows">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Warm Brutalist Deck: kraft canvas with cream panels and hard offset shadows">
   <rect width="800" height="450" fill="#F1D8B2"/>
 
   <!-- heading -->
-  <text x="400" y="76" text-anchor="middle" font-family="'Baloo 2','Fredoka',Nunito,ui-rounded,system-ui,sans-serif" font-size="44" font-weight="700" fill="#1C1917" letter-spacing="-0.5">The Rayfin Way</text>
+  <text x="400" y="76" text-anchor="middle" font-family="'Baloo 2','Fredoka',Nunito,ui-rounded,system-ui,sans-serif" font-size="44" font-weight="700" fill="#1C1917" letter-spacing="-0.5">Warm Brutalist Deck</text>
   <text x="400" y="106" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-size="16" fill="rgba(31,41,55,0.65)">kraft canvas · rounded display type · hard shadows</text>
 
   <!-- chips -->

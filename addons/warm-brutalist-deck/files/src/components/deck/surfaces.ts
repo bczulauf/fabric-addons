@@ -1,5 +1,5 @@
 /**
- * The Rayfin Way — neo-brutalist surface primitives.
+ * Warm Brutalist Deck — neo-brutalist surface primitives.
  *
  * Inline styles rather than Tailwind classes because these values are the
  * point: a 2.5px ink border and a hard 5px offset shadow with zero blur.

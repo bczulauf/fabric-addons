@@ -2,12 +2,12 @@
   "version": 1,
   "addons": [
     {
-      "slug": "the-rayfin-way",
-      "name": "The Rayfin Way",
-      "summary": "The styles and design brief behind the-rayfin-way, so your agent can build a site that looks like it.",
-      "description": "A kraft-paper canvas, rounded display type, and hard offset shadows with zero blur. This is the look of the-rayfin-way: a scroll-as-deck site that reads like a hand-made conference talk rather than a dashboard.\n\nYou get the Tailwind v4 theme, the layout primitives, and a design.md opinionated enough that an agent stops drifting after the second page. Includes an escape hatch for subtrees that mock real product UI.\n\nStart here if you want a site with a point of view.",
+      "slug": "warm-brutalist-deck",
+      "name": "Warm Brutalist Deck",
+      "summary": "Kraft-paper canvas, rounded display type, and hard offset shadows for scroll-as-deck sites.",
+      "description": "A warm palette and brutalist surfaces. The page is kraft paper rather than white, content sits on cream cards with heavy ink borders and hard offset shadows with zero blur, and everything is set in rounded display type.\n\nBuilt for scroll-as-deck sites: one page, full-bleed sections, one idea each. Reads like a hand-made conference talk rather than a dashboard.\n\nYou get the Tailwind v4 theme, the layout primitives, and a design.md opinionated enough that an agent stops drifting by the second page. Includes an escape hatch for subtrees that mock real product UI.",
       "category": "Design",
-      "tags": ["design", "tailwind", "css", "deck", "theme"],
+      "tags": ["design", "tailwind", "css", "deck", "neo-brutalism"],
       "version": "1.0.0",
       "author": "bczulauf",
       "preview": "preview.svg",
@@ -17,7 +17,7 @@
           "description": "The design brief your agent reads before building UI"
         },
         {
-          "path": "src/styles/rayfin-way.css",
+          "path": "src/styles/warm-brutalist.css",
           "description": "Tailwind v4 theme: fonts, palette, motion, product escape hatch"
         },
         {
@@ -29,7 +29,7 @@
           "description": "Panel and chip styling constants for diagrams"
         }
       ],
-      "promptNotes": "Two steps are easy to miss and the look does not survive either one. Import rayfin-way.css from the app entry, replacing any existing Tailwind import since this file already imports Tailwind. Then add the Google Fonts links for Baloo 2, Fredoka, and Nunito to index.html; the exact tags are commented at the top of the CSS. Requires Tailwind v4."
+      "promptNotes": "Two steps are easy to miss and the look does not survive either one. Import warm-brutalist.css from the app entry, replacing any existing Tailwind import since this file already imports Tailwind. Then add the Google Fonts links for Baloo 2, Fredoka, and Nunito to index.html; the exact tags are commented at the top of the CSS. Requires Tailwind v4."
     },
     {
       "slug": "fabric-look-and-feel",
