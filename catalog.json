@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "addons": [
+    {
+      "slug": "design-system-starter",
+      "name": "Design System Starter",
+      "summary": "Design tokens, type scale, and a design.md your agent can follow when building screens.",
+      "description": "A minimal design system you can drop into a Fabric App. Gives your agent a written point of view on spacing, colour, and typography so generated screens stay consistent instead of drifting page to page.\n\nStart here if your app looks like three different apps.",
+      "category": "Design",
+      "tags": ["design", "tokens", "tailwind", "css"],
+      "version": "1.0.0",
+      "author": "bczulauf",
+      "preview": "preview.svg",
+      "files": [
+        {
+          "path": "design/design.md",
+          "description": "The design brief your agent reads before building UI"
+        },
+        {
+          "path": "src/styles/tokens.css",
+          "description": "CSS custom properties for colour, spacing, radius, and type"
+        }
+      ],
+      "promptNotes": "Import tokens.css from the app's global stylesheet so the variables are available everywhere."
+    },
+    {
+      "slug": "fabric-look-and-feel",
+      "name": "Fabric Look and Feel",
+      "summary": "An app shell and layout conventions that make your app feel native to Fabric.",
+      "description": "Header, content frame, and empty-state patterns modelled on Fabric's own surfaces, plus a design note explaining when to use each one.\n\nUse this when your app will be embedded in a Fabric workspace and you want it to feel like it belongs there.",
+      "category": "Design",
+      "tags": ["layout", "shell", "fabric", "react"],
+      "version": "1.0.0",
+      "author": "bczulauf",
+      "preview": "preview.svg",
+      "files": [
+        {
+          "path": "design/fabric-design.md",
+          "description": "Layout and surface conventions for Fabric-embedded apps"
+        },
+        {
+          "path": "src/components/AppShell.tsx",
+          "description": "Header + content shell component"
+        }
+      ]
+    },
+    {
+      "slug": "agent-context-pack",
+      "name": "Agent Context Pack",
+      "summary": "AGENTS.md and a conventions skill so the next agent to touch your app knows the rules.",
+      "description": "Most Fabric Apps are edited by an agent more often than by a person. This add-on writes down the conventions an agent needs: where things live, what to run before claiming done, and what never to touch.\n\nPays for itself the second time you open the project.",
+      "category": "Agent",
+      "tags": ["agents", "conventions", "docs"],
+      "version": "1.0.0",
+      "author": "bczulauf",
+      "preview": "preview.svg",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "description": "Root agent context for the app"
+        },
+        {
+          "path": ".agents/skills/fabric-app-conventions/SKILL.md",
+          "description": "Conventions skill an agent loads before editing"
+        }
+      ],
+      "promptNotes": "If the project already has an AGENTS.md, merge the sections in rather than overwriting the file."
+    }
+  ]
+}
