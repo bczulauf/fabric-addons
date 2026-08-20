@@ -2,12 +2,12 @@
   "version": 1,
   "addons": [
     {
-      "slug": "design-system-starter",
-      "name": "Design System Starter",
-      "summary": "Design tokens, type scale, and a design.md your agent can follow when building screens.",
-      "description": "A minimal design system you can drop into a Fabric App. Gives your agent a written point of view on spacing, colour, and typography so generated screens stay consistent instead of drifting page to page.\n\nStart here if your app looks like three different apps.",
+      "slug": "the-rayfin-way",
+      "name": "The Rayfin Way",
+      "summary": "The styles and design brief behind the-rayfin-way, so your agent can build a site that looks like it.",
+      "description": "A kraft-paper canvas, rounded display type, and hard offset shadows with zero blur. This is the look of the-rayfin-way: a scroll-as-deck site that reads like a hand-made conference talk rather than a dashboard.\n\nYou get the Tailwind v4 theme, the layout primitives, and a design.md opinionated enough that an agent stops drifting after the second page. Includes an escape hatch for subtrees that mock real product UI.\n\nStart here if you want a site with a point of view.",
       "category": "Design",
-      "tags": ["design", "tokens", "tailwind", "css"],
+      "tags": ["design", "tailwind", "css", "deck", "theme"],
       "version": "1.0.0",
       "author": "bczulauf",
       "preview": "preview.svg",
@@ -17,11 +17,19 @@
           "description": "The design brief your agent reads before building UI"
         },
         {
-          "path": "src/styles/tokens.css",
-          "description": "CSS custom properties for colour, spacing, radius, and type"
+          "path": "src/styles/rayfin-way.css",
+          "description": "Tailwind v4 theme: fonts, palette, motion, product escape hatch"
+        },
+        {
+          "path": "src/components/deck/Section.tsx",
+          "description": "Section, SectionHeader, Panel, Em, and Stage primitives"
+        },
+        {
+          "path": "src/components/deck/surfaces.ts",
+          "description": "Panel and chip styling constants for diagrams"
         }
       ],
-      "promptNotes": "Import tokens.css from the app's global stylesheet so the variables are available everywhere."
+      "promptNotes": "Two steps are easy to miss and the look does not survive either one. Import rayfin-way.css from the app entry, replacing any existing Tailwind import since this file already imports Tailwind. Then add the Google Fonts links for Baloo 2, Fredoka, and Nunito to index.html; the exact tags are commented at the top of the CSS. Requires Tailwind v4."
     },
     {
       "slug": "fabric-look-and-feel",

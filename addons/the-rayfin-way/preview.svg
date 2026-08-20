@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="The Rayfin Way: kraft canvas with cream panels and hard offset shadows">
+  <rect width="800" height="450" fill="#F1D8B2"/>
+
+  <!-- heading -->
+  <text x="400" y="76" text-anchor="middle" font-family="'Baloo 2','Fredoka',Nunito,ui-rounded,system-ui,sans-serif" font-size="44" font-weight="700" fill="#1C1917" letter-spacing="-0.5">The Rayfin Way</text>
+  <text x="400" y="106" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-size="16" fill="rgba(31,41,55,0.65)">kraft canvas · rounded display type · hard shadows</text>
+
+  <!-- chips -->
+  <g font-family="'Baloo 2',Nunito,system-ui,sans-serif" font-size="12" font-weight="700" fill="#1F2937">
+    <rect x="238" y="128" width="86" height="26" rx="13" fill="#FFF7DC" stroke="#1F2937" stroke-width="2"/>
+    <rect x="240" y="130" width="86" height="26" rx="13" fill="#FFF7DC" stroke="#1F2937" stroke-width="2"/>
+    <text x="283" y="147" text-anchor="middle">PHILOSOPHY</text>
+
+    <rect x="338" y="128" width="72" height="26" rx="13" fill="#F38196" stroke="#1F2937" stroke-width="2"/>
+    <rect x="340" y="130" width="72" height="26" rx="13" fill="#F38196" stroke="#1F2937" stroke-width="2"/>
+    <text x="376" y="147" text-anchor="middle">PROCESS</text>
+
+    <rect x="424" y="128" width="62" height="26" rx="13" fill="#FFF7DC" stroke="#1F2937" stroke-width="2"/>
+    <rect x="426" y="130" width="62" height="26" rx="13" fill="#FFF7DC" stroke="#1F2937" stroke-width="2"/>
+    <text x="457" y="147" text-anchor="middle">MARKET</text>
+  </g>
+
+  <!-- three panels, hard offset shadow, no blur -->
+  <g>
+    <rect x="65" y="197" width="200" height="150" rx="16" fill="#1F2937"/>
+    <rect x="60" y="192" width="200" height="150" rx="16" fill="#FFF7DC" stroke="#1F2937" stroke-width="2.5"/>
+    <text x="82" y="224" font-family="'Baloo 2',Nunito,sans-serif" font-size="18" font-weight="800" fill="#1F2937">Point of view</text>
+    <g fill="rgba(31,41,55,0.28)">
+      <rect x="82" y="240" width="150" height="9" rx="4.5"/>
+      <rect x="82" y="257" width="132" height="9" rx="4.5"/>
+      <rect x="82" y="274" width="146" height="9" rx="4.5"/>
+    </g>
+    <rect x="82" y="272" width="60" height="13" rx="3" fill="rgba(255,255,255,0.75)"/>
+    <rect x="82" y="298" width="96" height="22" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)"/>
+    <text x="130" y="313" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-size="10" font-weight="700" fill="#292524" letter-spacing="1">SECTION 01</text>
+
+    <rect x="305" y="197" width="200" height="150" rx="16" fill="#1F2937"/>
+    <rect x="300" y="192" width="200" height="150" rx="16" fill="#FFF7DC" stroke="#1F2937" stroke-width="2.5"/>
+    <text x="322" y="224" font-family="'Baloo 2',Nunito,sans-serif" font-size="18" font-weight="800" fill="#1F2937">How we work</text>
+    <g fill="rgba(31,41,55,0.28)">
+      <rect x="322" y="240" width="140" height="9" rx="4.5"/>
+      <rect x="322" y="257" width="156" height="9" rx="4.5"/>
+      <rect x="322" y="274" width="118" height="9" rx="4.5"/>
+    </g>
+    <rect x="322" y="298" width="96" height="22" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)"/>
+    <text x="370" y="313" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-size="10" font-weight="700" fill="#292524" letter-spacing="1">SECTION 02</text>
+
+    <rect x="545" y="197" width="200" height="150" rx="16" fill="#1F2937"/>
+    <rect x="540" y="192" width="200" height="150" rx="16" fill="#FFF7DC" stroke="#1F2937" stroke-width="2.5"/>
+    <text x="562" y="224" font-family="'Baloo 2',Nunito,sans-serif" font-size="18" font-weight="800" fill="#1F2937">Where we win</text>
+    <g fill="rgba(31,41,55,0.28)">
+      <rect x="562" y="240" width="152" height="9" rx="4.5"/>
+      <rect x="562" y="257" width="124" height="9" rx="4.5"/>
+      <rect x="562" y="274" width="144" height="9" rx="4.5"/>
+    </g>
+    <rect x="562" y="298" width="96" height="22" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)"/>
+    <text x="610" y="313" text-anchor="middle" font-family="'Baloo 2',Nunito,sans-serif" font-size="10" font-weight="700" fill="#292524" letter-spacing="1">SECTION 03</text>
+  </g>
+
+  <!-- swatches -->
+  <g>
+    <rect x="279" y="382" width="34" height="34" rx="10" fill="#F1D8B2" stroke="#1F2937" stroke-width="2.5"/>
+    <rect x="325" y="382" width="34" height="34" rx="10" fill="#FFF7DC" stroke="#1F2937" stroke-width="2.5"/>
+    <rect x="371" y="382" width="34" height="34" rx="10" fill="#1F2937" stroke="#1F2937" stroke-width="2.5"/>
+    <rect x="417" y="382" width="34" height="34" rx="10" fill="#F38196" stroke="#1F2937" stroke-width="2.5"/>
+    <rect x="463" y="382" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+  </g>
+</svg>

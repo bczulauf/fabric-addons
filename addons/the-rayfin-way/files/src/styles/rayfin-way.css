@@ -1,0 +1,198 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ *
+ *  The Rayfin Way — theme                                             *
+ *                                                                     *
+ *  A warm, hand-made deck aesthetic: kraft-paper canvas, rounded       *
+ *  display type, and hard offset shadows instead of soft blur.         *
+ *                                                                     *
+ *  Requires the fonts. Add to index.html <head>:                       *
+ *  <link rel="preconnect" href="https://fonts.googleapis.com" />       *
+ *  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ *  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" />
+ * ------------------------------------------------------------------ */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-blue-50: oklch(0.97 0.014 254.6);
+  --color-blue-100: oklch(0.932 0.032 255.6);
+  --color-blue-500: oklch(0.623 0.214 259.1);
+  --color-blue-600: oklch(0.546 0.245 262.9);
+  --color-blue-700: oklch(0.488 0.243 264.4);
+
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Baloo 2', 'Fredoka', ui-sans-serif, system-ui, sans-serif;
+
+  /* Canvas and ink. Change --color-canvas to re-skin the whole app. */
+  --color-canvas: #f1d8b2;
+  --color-panel: #fff7dc;
+  --color-ink: #1f2937;
+  --color-accent: #f38196;
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-canvas);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  .font-honk {
+    font-family: 'Baloo 2', var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  /* Motion is decorative and always looping or entrance-only. Nothing
+     here communicates state, so it is safe to disable wholesale. */
+  @keyframes bob {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  .animate-bob {
+    animation: bob 4s ease-in-out infinite;
+  }
+
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(-1.5deg);
+    }
+    50% {
+      transform: rotate(1.5deg);
+    }
+  }
+  .animate-wiggle {
+    animation: wiggle 3.2s ease-in-out infinite;
+  }
+
+  @keyframes popIn {
+    0% {
+      transform: scale(0.5);
+      opacity: 0;
+    }
+    60% {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  .animate-pop {
+    animation: popIn 0.4s ease-out both;
+  }
+
+  @keyframes slideIn {
+    0% {
+      transform: translateY(8px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .animate-slide {
+    animation: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes riseIn {
+    from {
+      transform: translateY(10px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .animate-rise {
+    animation: riseIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .animate-fade {
+    animation: fadeIn 0.4s ease-out both;
+  }
+
+  @keyframes blink {
+    0%,
+    50% {
+      opacity: 1;
+    }
+    50.01%,
+    100% {
+      opacity: 0;
+    }
+  }
+  .animate-blink {
+    animation: blink 1s step-end infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bob,
+  .animate-wiggle,
+  .animate-pop,
+  .animate-slide,
+  .animate-rise,
+  .animate-fade,
+  .animate-blink {
+    animation: none;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ *  Product-chrome escape hatch                                        *
+ *                                                                     *
+ *  When a subtree simulates a real Microsoft product (a screenshot     *
+ *  mock, an embedded demo), the playful theme reads as wrong. Wrap     *
+ *  that subtree in .product-root to swap back to Segoe UI on white     *
+ *  without disturbing the surrounding page.                            *
+ * ------------------------------------------------------------------ */
+.product-root {
+  --font-sans:
+    'Segoe UI', 'Segoe UI Web (West European)', -apple-system,
+    BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: rgb(31, 41, 55);
+  letter-spacing: normal;
+}
+
+.product-root .font-display,
+.product-root .font-honk {
+  font-family: var(--font-sans);
+  letter-spacing: normal;
+}
