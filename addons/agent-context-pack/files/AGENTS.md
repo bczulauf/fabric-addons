@@ -55,7 +55,23 @@ strength of having written the code.
 
 ## Auth
 
-Local development uses a mock email/password flow. Deployed apps use Fabric
-Entra SSO only. The route guard is client-side: it gates the app experience,
-not raw file access. Anything that genuinely must be protected belongs behind
-the data layer with a role policy.
+Deployed apps use Fabric Entra SSO only. Password auth is a local-dev
+convenience and does not work deployed.
+
+Once the app has been deployed once, run local dev **against the deployed
+backend** so you exercise real SSO rather than a mock:
+
+```bash
+rayfin env --framework vite && vite
+```
+
+That refreshes `.env.local` from `rayfin/.deployments.json`. The dev origin must
+be listed in `allowedRedirectUris` in `rayfin/rayfin.yml`, and `localhost` and
+`127.0.0.1` count as different origins there.
+
+Beware: `npm run dev` is often wired to run `rayfin up` first, which is a real
+deploy. Check the script before running it.
+
+The route guard is client-side: it gates the app experience, not raw file
+access. Anything that genuinely must be protected belongs behind the data layer
+with a role policy.

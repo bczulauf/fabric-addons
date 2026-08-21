@@ -62,6 +62,10 @@ implementation detail.
 speculatively, as a way to test a change, or because it seemed like the natural
 next step. Build locally and stop. Deployment is a human decision.
 
+Note that `npm run dev` in a Rayfin scaffold frequently runs `rayfin up` before
+starting Vite. Read the script rather than assuming `dev` is inert. To iterate
+on the UI without deploying, run Vite directly.
+
 ## Reporting
 
 When you finish, state what changed, what you ran to verify it, and anything you
